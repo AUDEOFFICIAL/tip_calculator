@@ -1,17 +1,30 @@
-# tip_calculator
+# Tip Calculator
 
-A new Flutter project.
+**Name:** YOUR NAME HERE
+**Lab:** MOBPROG Lab 01b, Hello Flutter: Tip Calculator
 
-## Getting Started
+A Flutter app that works out the tip and the total for a bill at 10%, 15% or 20%.
 
-This project is a starting point for a Flutter application.
+![Tip Calculator with a 500 bill at 15%](screenshots/tip_calculator.png)
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Bill amount field with a number keyboard
+- 10%, 15% and 20% buttons (SegmentedButton)
+- Tip and total update right away and always show two decimals
+- Shows "Enter a valid amount" when the bill is empty or not a number
+- Material 3 theme made with `ColorScheme.fromSeed`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```
+flutter pub get
+flutter run -d chrome
+```
+
+## Check it
+
+```
+flutter analyze
+flutter test
+```
