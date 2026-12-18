@@ -1,9 +1,3 @@
-// Lab 01b: Hello Flutter, Tip Calculator.
-//
-// Note: the lab starter imports package:flutter/material.dart. Since
-// Flutter 3.47 that import is deprecated in favor of
-// package:material_ui/material_ui.dart, so this file uses the new one to keep
-// flutter analyze clean.
 import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const TipApp());
@@ -24,10 +18,6 @@ class TipApp extends StatelessWidget {
   }
 }
 
-/// Reads the bill the user typed.
-///
-/// Returns null when the text is empty, is not a number, is negative, or is
-/// not a finite number (for example "NaN" or "Infinity").
 double? parseBill(String input) {
   final value = double.tryParse(input.trim());
   if (value == null || !value.isFinite || value < 0) {

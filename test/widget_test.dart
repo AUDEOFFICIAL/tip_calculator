@@ -37,7 +37,6 @@ void main() {
   ) async {
     await tester.pumpWidget(const TipApp());
 
-    // Empty bill shows the message instead of a number.
     expect(find.text('Enter a valid amount'), findsOneWidget);
 
     await tester.enterText(find.byType(TextField), '500');
