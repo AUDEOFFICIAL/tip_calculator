@@ -1,6 +1,6 @@
 # Tip Calculator
 
-**Name:** YOUR NAME HERE
+**Name:** RON AUDEMAR ROBLES
 **Lab:** MOBPROG Lab 01b, Hello Flutter: Tip Calculator
 
 A Flutter app that works out the tip and the total for a bill at 10%, 15% or 20%.
